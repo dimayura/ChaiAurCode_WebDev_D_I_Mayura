@@ -1,0 +1,36 @@
+body{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin: 0;
+            padding: 0;
+            height: 100vh;
+            background-color:#c6ebc2;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+        .card{
+            display: flex;
+            justify-content: center;
+            text-align: center;
+            flex-direction: column;
+            background-color: #06df20;
+            padding: 30px;
+            border-radius: 10px;
+        }
+        input{
+            margin-bottom: 20px;
+            padding: 10px;
+            border-radius: 10px;
+        }
+        button{
+            padding: 8px;
+            border-radius: 10px;
+            background-color: rgb(171, 242, 171);
+        }
+        button:hover{
+            background-color:  rgb(109, 241, 109);
+        }
+        form{
+            display: flex;
+            flex-direction: column;
+        }

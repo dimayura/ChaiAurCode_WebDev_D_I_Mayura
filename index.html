@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <!-- NOTE:
+    inline css> id> class> internal css> external css
+    specificity : this is when browser decides when there is a conflict( multiple styles(inline/internal/external css) are available for an element) 
+    eg: when internal css and external css are available for same element , which ever loads last will win,so external css will win (assuming both didn't have id/class)-->
+    <style>
+        p,h3{
+            color:blue
+        }
+        .bluetext{
+            color:darkblue
+        }
+        #heading3{
+            font-family: monospace;
+        }
+    </style>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1 style="color:red">Lorem ipsum dolor sit amet consectetur.</h1>
+    <h2 style="color:orangered">Lorem ipsum dolor sit.</h2>
+    <h3 id="heading3">Lorem, ipsum dolor.</h3>
+    <p class="bluetext">Lorem ipsum dolor sit amet consectetur adipisicing elit. Quo ipsum quam laborum velit eos. Labore quidem hic unde veritatis alias quos explicabo aperiam possimus. Odit laboriosam asperiores illo repudiandae ipsum vero necessitatibus earum. Harum aut inventore aperiam quam, voluptatum fuga.</p>
+</body>
+</html>
